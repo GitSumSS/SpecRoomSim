@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this software and the associated research article when available."
+title: "SpecRoomSim: a full-spectrum simulation testbed and leakage-controlled validation of machine-learning melanopic-EDI estimators"
+version: 0.4.0
+license: MIT
+type: software
+authors:
+  - name: "Anonymous (withheld for double-anonymised peer review)"
+keywords:
+  - melanopic EDI
+  - CIE S 026
+  - daylighting simulation
+  - nested cross-validation
+  - machine-learning validation
+abstract: >-
+  A reduced-order spectral simulation testbed with tabulated CIE observer functions, and the
+  nested scene-grouped validation, protocol ablations, diagnostics and noise stress test used
+  to compare camera-based estimators of melanopic equivalent daylight illuminance.

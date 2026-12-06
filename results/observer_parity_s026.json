@@ -1,0 +1,15 @@
+{
+ "grid_nm": [
+  380,
+  780,
+  10
+ ],
+ "peak_nm_s026": 490.0,
+ "peak_nm_tn003_grid": 490.0,
+ "max_abs_relative_difference": 0.0013986420555308875,
+ "median_abs_relative_difference": 0.00046252254785042983,
+ "max_abs_log10_difference_at_5nm_nodes": 0.0006069981391938484,
+ "log10_rounding_bound": 0.001,
+ "max_mEDI_relative_change_bound": 0.0013986420555308875,
+ "views_within_bound_of_250lx": 1
+}

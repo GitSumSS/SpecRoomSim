@@ -1,0 +1,234 @@
+{
+ "thresholds_lx": [
+  200,
+  250,
+  300
+ ],
+ "n_views": 1600,
+ "results": {
+  "Constant-DER|srgb": {
+   "200": {
+    "agreement": 0.875,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.8639583333333333,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.8541666666666666,
+    "n_positive": 853
+   }
+  },
+  "Linear-global|srgb": {
+   "200": {
+    "agreement": 0.9895833333333334,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.993125,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9908333333333333,
+    "n_positive": 853
+   }
+  },
+  "Linear-global|broad": {
+   "200": {
+    "agreement": 0.98875,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.986875,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9870833333333334,
+    "n_positive": 853
+   }
+  },
+  "Linear-global|rgb_plus": {
+   "200": {
+    "agreement": 0.995625,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9972916666666668,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9968749999999998,
+    "n_positive": 853
+   }
+  },
+  "Poly-global|srgb": {
+   "200": {
+    "agreement": 0.9316666666666666,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9514583333333334,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9395833333333333,
+    "n_positive": 853
+   }
+  },
+  "Poly-global|broad": {
+   "200": {
+    "agreement": 0.9547916666666666,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9689583333333333,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9641666666666667,
+    "n_positive": 853
+   }
+  },
+  "Poly-global|rgb_plus": {
+   "200": {
+    "agreement": 0.9679166666666666,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9866666666666667,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.980625,
+    "n_positive": 853
+   }
+  },
+  "Ridge-regional|srgb": {
+   "200": {
+    "agreement": 0.9477083333333334,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9566666666666667,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9420833333333333,
+    "n_positive": 853
+   }
+  },
+  "Ridge-regional|broad": {
+   "200": {
+    "agreement": 0.9460416666666666,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9491666666666667,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.933125,
+    "n_positive": 853
+   }
+  },
+  "Ridge-regional|rgb_plus": {
+   "200": {
+    "agreement": 0.9535416666666667,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9689583333333335,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9575,
+    "n_positive": 853
+   }
+  },
+  "MLP-global|srgb": {
+   "200": {
+    "agreement": 0.990625,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.99375,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9897916666666667,
+    "n_positive": 853
+   }
+  },
+  "MLP-global|broad": {
+   "200": {
+    "agreement": 0.99125,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9874999999999999,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9879166666666667,
+    "n_positive": 853
+   }
+  },
+  "MLP-global|rgb_plus": {
+   "200": {
+    "agreement": 0.9966666666666667,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9958333333333335,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.995625,
+    "n_positive": 853
+   }
+  },
+  "MLP-regional|srgb": {
+   "200": {
+    "agreement": 0.9839583333333333,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9899999999999999,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9899999999999999,
+    "n_positive": 853
+   }
+  },
+  "MLP-regional|broad": {
+   "200": {
+    "agreement": 0.9856250000000001,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9870833333333332,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9862500000000001,
+    "n_positive": 853
+   }
+  },
+  "MLP-regional|rgb_plus": {
+   "200": {
+    "agreement": 0.9866666666666667,
+    "n_positive": 1093
+   },
+   "250": {
+    "agreement": 0.9899999999999999,
+    "n_positive": 943
+   },
+   "300": {
+    "agreement": 0.9904166666666666,
+    "n_positive": 853
+   }
+  }
+ }
+}

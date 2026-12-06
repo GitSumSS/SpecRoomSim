@@ -1,0 +1,243 @@
+{
+ "480 nm channel centre 460 nm, sigma 12 nm|rgb_plus:460:12": {
+  "label": "480 nm channel centre 460 nm, sigma 12 nm",
+  "camera": "rgb_plus:460:12",
+  "resolution": 32,
+  "smel_span_residual": 0.5869918488540696,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.170760544448704
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.02000164195898374,
+    "p90": 0.0576700086621121,
+    "rmse_lx": 78.10895539974588,
+    "agreement": 0.9927083333333333
+   },
+   "MLP-global": {
+    "scene_median": 0.01999408788530977,
+    "p90": 0.06239645041700553,
+    "rmse_lx": 84.88926749821755,
+    "agreement": 0.994375
+   }
+  },
+  "mEDI_max_lx": 19594.4296875
+ },
+ "480 nm channel centre 470 nm, sigma 12 nm|rgb_plus:470:12": {
+  "label": "480 nm channel centre 470 nm, sigma 12 nm",
+  "camera": "rgb_plus:470:12",
+  "resolution": 32,
+  "smel_span_residual": 0.4991895742164256,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.17076054445506147
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.00458082540440071,
+    "p90": 0.01310032489397659,
+    "rmse_lx": 15.123606339718878,
+    "agreement": 0.9977083333333333
+   },
+   "MLP-global": {
+    "scene_median": 0.01423517488290158,
+    "p90": 0.047956799438274085,
+    "rmse_lx": 54.999150478838786,
+    "agreement": 0.99625
+   }
+  },
+  "mEDI_max_lx": 19594.4296875
+ },
+ "480 nm channel centre 490 nm, sigma 12 nm|rgb_plus:490:12": {
+  "label": "480 nm channel centre 490 nm, sigma 12 nm",
+  "camera": "rgb_plus:490:12",
+  "resolution": 32,
+  "smel_span_residual": 0.29427238256923055,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.17076054445507885
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.005448674845009287,
+    "p90": 0.013586575623924577,
+    "rmse_lx": 11.26603010713859,
+    "agreement": 0.9975
+   },
+   "MLP-global": {
+    "scene_median": 0.01152642840586789,
+    "p90": 0.036753779678250574,
+    "rmse_lx": 59.681365949984496,
+    "agreement": 0.996875
+   }
+  },
+  "mEDI_max_lx": 19594.4296875
+ },
+ "480 nm channel centre 500 nm, sigma 12 nm|rgb_plus:500:12": {
+  "label": "480 nm channel centre 500 nm, sigma 12 nm",
+  "camera": "rgb_plus:500:12",
+  "resolution": 32,
+  "smel_span_residual": 0.3081147772359503,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.17076054445507885
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.0025568371320905865,
+    "p90": 0.0062409537759822295,
+    "rmse_lx": 4.54740108291441,
+    "agreement": 0.99875
+   },
+   "MLP-global": {
+    "scene_median": 0.011110241580456488,
+    "p90": 0.0440924511070702,
+    "rmse_lx": 73.80390542813007,
+    "agreement": 0.999375
+   }
+  },
+  "mEDI_max_lx": 19594.4296875
+ },
+ "480 nm channel centre 480 nm, sigma 6 nm|rgb_plus:480:6": {
+  "label": "480 nm channel centre 480 nm, sigma 6 nm",
+  "camera": "rgb_plus:480:6",
+  "resolution": 32,
+  "smel_span_residual": 0.5002155477923332,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.08552030862357488
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.009090944344189923,
+    "p90": 0.02208621906509589,
+    "rmse_lx": 21.185584473407882,
+    "agreement": 0.996875
+   },
+   "MLP-global": {
+    "scene_median": 0.01164966948779578,
+    "p90": 0.036857824562768225,
+    "rmse_lx": 49.56650500303288,
+    "agreement": 0.99625
+   }
+  },
+  "mEDI_max_lx": 19594.4296875
+ },
+ "480 nm channel centre 480 nm, sigma 24 nm|rgb_plus:480:24": {
+  "label": "480 nm channel centre 480 nm, sigma 24 nm",
+  "camera": "rgb_plus:480:24",
+  "resolution": 32,
+  "smel_span_residual": 0.186493430027209,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.34151447150847936
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.001476490628635865,
+    "p90": 0.0047420195253623345,
+    "rmse_lx": 6.048431279099414,
+    "agreement": 0.9991666666666666
+   },
+   "MLP-global": {
+    "scene_median": 0.012073128244604683,
+    "p90": 0.03850904215708795,
+    "rmse_lx": 52.41557792834281,
+    "agreement": 0.99625
+   }
+  },
+  "mEDI_max_lx": 19594.4296875
+ },
+ "resolution 64 px|srgb": {
+  "label": "resolution 64 px",
+  "camera": "srgb",
+  "resolution": 64,
+  "smel_span_residual": 0.596694227171258,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.021254421073071083,
+    "p90": 0.06686757682884555,
+    "rmse_lx": 87.51151893420173,
+    "agreement": 0.9897916666666666
+   },
+   "MLP-global": {
+    "scene_median": 0.018614156064111355,
+    "p90": 0.060196259332419615,
+    "rmse_lx": 41.1898073613622,
+    "agreement": 0.9925
+   }
+  },
+  "mEDI_max_lx": 19614.775390625
+ },
+ "resolution 64 px|broad": {
+  "label": "resolution 64 px",
+  "camera": "broad",
+  "resolution": 64,
+  "smel_span_residual": 0.4731525586088605,
+  "relative_integrated_response": [
+   1.0,
+   0.942229177397773,
+   0.7115738314993189
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.032323831141232065,
+    "p90": 0.07957920296190925,
+    "rmse_lx": 78.78086007990782,
+    "agreement": 0.9860416666666667
+   },
+   "MLP-global": {
+    "scene_median": 0.027828672322842533,
+    "p90": 0.07540393989632996,
+    "rmse_lx": 45.70055234483035,
+    "agreement": 0.989375
+   }
+  },
+  "mEDI_max_lx": 19614.775390625
+ },
+ "resolution 64 px|rgb_plus": {
+  "label": "resolution 64 px",
+  "camera": "rgb_plus",
+  "resolution": 64,
+  "smel_span_residual": 0.3838943293398877,
+  "relative_integrated_response": [
+   1.0,
+   0.6539207700619114,
+   0.6203325551851576,
+   0.17076054445507882
+  ],
+  "metrics": {
+   "Linear-global": {
+    "scene_median": 0.006374907658516617,
+    "p90": 0.01668584694902557,
+    "rmse_lx": 14.891405259933302,
+    "agreement": 0.995625
+   },
+   "MLP-global": {
+    "scene_median": 0.010322656732920798,
+    "p90": 0.03251053567069085,
+    "rmse_lx": 97.99937169323773,
+    "agreement": 0.9975
+   }
+  },
+  "mEDI_max_lx": 19614.775390625
+ }
+}

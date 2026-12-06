@@ -1,0 +1,95 @@
+{
+ "spectral_rank": {
+  "n_views": 400,
+  "n_wavelengths": 41,
+  "shape_participation_ratio": 2.0141246099307435,
+  "shape_components_for_99pct": 4,
+  "shape_components_for_999pct": 6,
+  "shape_components_for_9999pct": 8,
+  "melanopic_recovery_from_k_principal_spectra": {
+   "1": {
+    "median": 0.6652628415676823,
+    "max": 1.7710780729593587
+   },
+   "2": {
+    "median": 0.06536976169163501,
+    "max": 1.0636566396530909
+   },
+   "3": {
+    "median": 0.04702908221401083,
+    "max": 0.6038806633458649
+   },
+   "4": {
+    "median": 0.012018612399686789,
+    "max": 0.23625470203412197
+   },
+   "5": {
+    "median": 0.01538537690298537,
+    "max": 0.23376765689659323
+   },
+   "6": {
+    "median": 0.0018579414151466771,
+    "max": 0.09469828621555913
+   },
+   "7": {
+    "median": 0.001115105468550096,
+    "max": 0.04488166105364826
+   }
+  },
+  "in_sample_linear_global_median_are": {
+   "srgb": 0.022396760402174955,
+   "broad": 0.03061776704680951,
+   "rgb_plus": 0.004662101813693445
+  }
+ },
+ "target_64px": {
+  "target_vs_32px_relative_change": {
+   "median": 0.0138787646960723,
+   "p95": 0.08989131254401228,
+   "max": 0.22799532927896896
+  },
+  "srgb": {
+   "Linear-global": {
+    "scene_median": 0.031125466224092818,
+    "rmse_lx": 87.55229375194041
+   }
+  },
+  "broad": {
+   "Linear-global": {
+    "scene_median": 0.03826102291210916,
+    "rmse_lx": 79.05549995129316
+   }
+  },
+  "rgb_plus": {
+   "Linear-global": {
+    "scene_median": 0.01774536768634566,
+    "rmse_lx": 24.86322120010847
+   }
+  }
+ },
+ "target_128px": {
+  "target_vs_32px_relative_change": {
+   "median": 0.013663682134488231,
+   "p95": 0.07610334845823725,
+   "max": 0.23058719400078037
+  },
+  "srgb": {
+   "Linear-global": {
+    "scene_median": 0.030340073164083832,
+    "rmse_lx": 86.09872999898779
+   }
+  },
+  "broad": {
+   "Linear-global": {
+    "scene_median": 0.038512427938685416,
+    "rmse_lx": 77.274652108041
+   }
+  },
+  "rgb_plus": {
+   "Linear-global": {
+    "scene_median": 0.016553239805622767,
+    "rmse_lx": 22.788213473738242
+   }
+  }
+ }
+}

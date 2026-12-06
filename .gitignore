@@ -1,0 +1,32 @@
+# Local manuscript and correspondence
+/paper2/
+/private/
+
+# Keep results, datasets, figures and tables tracked.
+# Only temporary experiment batch shards are excluded.
+/results/sensor_uncertainty_b*.json
+
+# Python environments, caches and packaging output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*.aux
+*.blg
+*.out
+*.toc
+*.bbl
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store
+Thumbs.db

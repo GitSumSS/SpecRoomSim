@@ -1,0 +1,18 @@
+{
+  "type": "shared_light_field",
+  "seed": 8127,
+  "n_scenes": 160,
+  "views_per_scene": 10,
+  "shared_per_scene": [
+    "sky",
+    "control",
+    "room"
+  ],
+  "varied_per_view": [
+    "eye position",
+    "yaw",
+    "pitch"
+  ],
+  "spectral_step_nm": 10,
+  "angular_resolution": 32
+}

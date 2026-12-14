@@ -1,0 +1,83 @@
+{
+  "population": "m3",
+  "seed": 20261207,
+  "n_scenes": 160,
+  "views_per_scene": 10,
+  "repeats": 3,
+  "outer_folds": 5,
+  "grouped_fold_seeds": [
+    72001,
+    72002,
+    72003
+  ],
+  "view_fold_seeds": [
+    72101,
+    72102,
+    72103
+  ],
+  "reference_medi_range_lx": [
+    13.577433586120605,
+    26733.416015625
+  ],
+  "icc1_medi_within_scene": 0.04672351299801072,
+  "metrics": {
+    "clean|rgb_plus|MLP-global": {
+      "scene_median_are": 0.01013598973748463,
+      "scene_median_are_mean": 0.01110780290381969,
+      "p90_are_mean": 0.03441447599187417,
+      "rmse_lx_mean": 329.3323532886495,
+      "gross_are_gt_0_5_pct": 0.10416666666666667,
+      "extreme_are_gt_1_pct": 0.0,
+      "max_ae_lx_mean": 12997.021484375,
+      "repeat_scene_median_are": [
+        0.009445345211760372,
+        0.010658655710400764,
+        0.009055810947487074
+      ]
+    },
+    "clean|rgb_plus|Linear-global": {
+      "scene_median_are": 0.006262303383893121,
+      "scene_median_are_mean": 0.006791161040297549,
+      "p90_are_mean": 0.016139876855010064,
+      "rmse_lx_mean": 11.800575129429234,
+      "gross_are_gt_0_5_pct": 0.0,
+      "extreme_are_gt_1_pct": 0.0,
+      "max_ae_lx_mean": 191.00390625,
+      "repeat_scene_median_are": [
+        0.00629221218431786,
+        0.006225666456069025,
+        0.0062003333155032205
+      ]
+    },
+    "clean|rgb_plus|Ratio-MLP-global": {
+      "scene_median_are": 0.005315657471287804,
+      "scene_median_are_mean": 0.006292921553521041,
+      "p90_are_mean": 0.017205986181773426,
+      "rmse_lx_mean": 13.400371155797435,
+      "gross_are_gt_0_5_pct": 0.04166666666666667,
+      "extreme_are_gt_1_pct": 0.0,
+      "max_ae_lx_mean": 313.3938802083333,
+      "repeat_scene_median_are": [
+        0.005768564732814414,
+        0.005360349483486798,
+        0.0052846029284962116
+      ]
+    }
+  },
+  "posthoc_baseline_contrasts": {
+    "rgb_plus": {
+      "linear_vs_mlp_scene_median_are": {
+        "mean_scene_difference_a_minus_b": -0.004316641863522141,
+        "ci95_percentile": [
+          -0.004996214856630926,
+          -0.0036578729236055566
+        ],
+        "fraction_scenes_a_better": 0.90625,
+        "n_scenes": 160
+      },
+      "linear_median": 0.006262303383893121,
+      "mlp_median": 0.01013598973748463,
+      "ratio_mlp_median": 0.005315657471287804
+    }
+  }
+}

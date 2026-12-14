@@ -1,0 +1,18 @@
+{
+  "type": "fresh_independent_views",
+  "seed": 20261207,
+  "n_scenes": 160,
+  "views_per_scene": 10,
+  "shared_per_scene": [
+    "room"
+  ],
+  "varied_per_view": [
+    "sky",
+    "control",
+    "eye position",
+    "yaw",
+    "pitch"
+  ],
+  "spectral_step_nm": 10,
+  "angular_resolution": 32
+}

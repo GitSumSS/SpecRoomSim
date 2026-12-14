@@ -1,0 +1,98 @@
+{
+ "checks": {
+  "photopic_peak_nm": {
+   "value": 555.0,
+   "target": 555.0,
+   "pass": true
+  },
+  "ybar_equals_V_on_grid": {
+   "value": true,
+   "pass": true
+  },
+  "melanopic_peak_nm": {
+   "value": 491.0,
+   "target_approx": 490.0,
+   "pass": true
+  },
+  "K_mel_D65_mW_per_lm": {
+   "value": 1.3262,
+   "target": 1.3262,
+   "pass": true
+  }
+ },
+ "sensors": {
+  "srgb": {
+   "peak_response": [
+    2.475644436,
+    1.5089870899999998,
+    1.88409461
+   ],
+   "peak_wavelength_nm": [
+    610.0,
+    540.0,
+    450.0
+   ],
+   "integrated_response_nm": [
+    176.1504063575535,
+    115.18840937204999,
+    109.271831672685
+   ],
+   "integrated_relative_to_largest_channel": [
+    1.0,
+    0.6539207700619114,
+    0.6203325551851576
+   ],
+   "smel_channel_span_relative_residual": 0.596694227171258
+  },
+  "broad": {
+   "peak_response": [
+    1.0,
+    1.0,
+    0.9974522306792805
+   ],
+   "peak_wavelength_nm": [
+    600.0,
+    540.0,
+    460.0
+   ],
+   "integrated_response_nm": [
+    218.79130926732273,
+    206.15155535273124,
+    155.68617023410127
+   ],
+   "integrated_relative_to_largest_channel": [
+    1.0,
+    0.942229177397773,
+    0.7115738314993189
+   ],
+   "smel_channel_span_relative_residual": 0.4731525586088605
+  },
+  "rgb_plus": {
+   "peak_response": [
+    2.475644436,
+    1.5089870899999998,
+    1.88409461,
+    1.0
+   ],
+   "peak_wavelength_nm": [
+    610.0,
+    540.0,
+    450.0,
+    480.0
+   ],
+   "integrated_response_nm": [
+    176.1504063575535,
+    115.18840937204999,
+    109.271831672685,
+    30.07953929559921
+   ],
+   "integrated_relative_to_largest_channel": [
+    1.0,
+    0.6539207700619114,
+    0.6203325551851576,
+    0.17076054445507882
+   ],
+   "smel_channel_span_relative_residual": 0.3838943293398877
+  }
+ }
+}

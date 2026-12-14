@@ -1,0 +1,91 @@
+# Never place journal manuscripts or submission files in this code repository
+/submission_files/
+/submission/
+/manuscript/
+/manuscripts/
+/**/Manuscript*.doc
+/**/Manuscript*.docx
+/**/Supplementary*.doc
+/**/Supplementary*.docx
+/**/CoverLetter*.doc
+/**/CoverLetter*.docx
+/**/ResponseToReviewers*.doc
+/**/ResponseToReviewers*.docx
+/**/*Experiment_Report*.doc
+/**/*Experiment_Report*.docx
+/**/Author_Action*.docx
+/**/Manuscript*.pdf
+/**/Supplementary*.pdf
+/**/CoverLetter*.pdf
+/**/ResponseToReviewers*.pdf
+/**/JSTL*Submission*.pdf
+*.doc
+*.docx
+*.odt
+*.rtf
+
+# Manuscript sources and generated LaTeX auxiliaries
+/**/manuscript.tex
+/**/supplementary.tex
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artefacts
+build/
+dist/
+*.egg-info/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Checkpoints and logs (reproducibility result arrays such as .npz are retained)
+*.pkl
+*.pickle
+*.ckpt
+*.checkpoint
+*.log
+
+# Editors / operating systems
+.vscode/
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Local lighting-render intermediates
+*.oct
+*.hdr
+*.pic
+*.unf
+
+# Reviewer/editorial correspondence and working review notes
+Pre-submission-Review*.md
+**/Pre-submission-Review*.md
+**/Peer_Review_Report*.docx
+**/Reviewer_Report*.docx
+**/*Author_Action*.docx
+**/*Revision_Status*.docx
+**/Submission_Upload_Notes*.txt

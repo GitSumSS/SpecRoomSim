@@ -1,0 +1,29 @@
+{
+  "linear_vs_mlp": {
+    "mean_scene_difference_a_minus_b": -0.004316641863522141,
+    "ci95_percentile": [
+      -0.004996214856630926,
+      -0.0036578729236055566
+    ],
+    "fraction_scenes_a_better": 0.90625,
+    "n_scenes": 160
+  },
+  "linear_vs_ratio": {
+    "mean_scene_difference_a_minus_b": 0.0004982394867765075,
+    "ci95_percentile": [
+      -2.2794095368278886e-05,
+      0.0009867612457791779
+    ],
+    "fraction_scenes_a_better": 0.3375,
+    "n_scenes": 160
+  },
+  "ratio_vs_mlp": {
+    "mean_scene_difference_a_minus_b": -0.0048148813502986495,
+    "ci95_percentile": [
+      -0.005417136305749442,
+      -0.004242655055670902
+    ],
+    "fraction_scenes_a_better": 0.94375,
+    "n_scenes": 160
+  }
+}

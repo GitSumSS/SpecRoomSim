@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this software and the associated research article when available."
+title: "SpecRoomSim: reduced-order spectral simulation and reproducible benchmarking of camera-based melanopic-EDI estimators"
+version: 0.4.0
+license: MIT
+type: software
+authors:
+  - name: "Anonymous (withheld for double-anonymised peer review)"
+keywords:
+  - melanopic EDI
+  - CIE S 026
+  - daylighting simulation
+  - nested cross-validation
+  - machine-learning validation
+abstract: >-
+  A reduced-order spectral simulation testbed with tabulated CIE observer functions, and the
+  scene-grouped benchmark, protocol ablations, diagnostics and noise stress tests used to compare
+  camera-based estimators of melanopic equivalent daylight illuminance within a parametric simulation.
